@@ -1,7 +1,7 @@
 # PP-OCRv6 — No-Paddle ONNX Runtime Pipeline
 
 [![ARM KleidiAI](https://img.shields.io/badge/ARM-KleidiAI-blue)](https://gitlab.arm.com/kleidi/kleidiai)
-[![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-%3E%3D1.19-green)](https://onnxruntime.ai)
+[![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-%3E%3D1.24-green)](https://onnxruntime.ai)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-yellow)](https://python.org)
 
 End-to-end PP-OCRv6 inference pipeline that **removes every PaddlePaddle runtime dependency**. All three sub-networks (detector, classifier, recognizer) run via `onnxruntime` with **KleidiAI-accelerated kernels** on `aarch64`.
@@ -43,6 +43,8 @@ For **KleidiAI**-optimised ORT on Arm:
 ```bash
 pip install onnxruntime-arm64   # Arm-official build with i8mm / SVE2 / BF16
 ```
+
+> **ORT 1.24 highlights:** shared `ort.Environment()` thread-pool, `enable_mem_reuse`, `use_prepacked_constants` for KleidiAI GEMM, and improved INT8/INT4 QDQ graph passes.
 
 ---
 

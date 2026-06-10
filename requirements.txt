@@ -1,4 +1,4 @@
-onnxruntime>=1.19.0
+onnxruntime>=1.24.0
 numpy>=1.24.0
 opencv-python-headless>=4.8.0
 Pillow>=10.0.0
@@ -9,4 +9,4 @@ Pillow>=10.0.0
 # paddle2onnx>=1.2.0
 
 # Quantisation (optional, install alongside onnxruntime):
-# onnxruntime-tools>=1.19.0
+# onnxruntime-tools>=1.24.0
