@@ -1,0 +1,28 @@
+# Model binaries
+onnx_models/
+paddle_models/
+
+# Calibration & test images
+calib_images/
+
+# Character dictionary (download separately)
+ppocr_keys_v1.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# ORT profiling output
+*_profile*.json
+
+# Annotated output images
+result.jpg
+
+# macOS
+.DS_Store
